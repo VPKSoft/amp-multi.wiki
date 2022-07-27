@@ -1,0 +1,1 @@
+[MacOS icon creation](https://www.codingforentrepreneurs.com/blog/create-icns-icons-for-macos-apps/)
