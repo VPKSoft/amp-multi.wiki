@@ -6,4 +6,4 @@
 ### Dependencies
 You might need to install [FUSE](https://github.com/AppImage/AppImageKit/wiki/FUSE): `sudo apt install libfuse2`
 
-~This was tested on clean Ubuntu install (Ubuntu 22.04.1 LTS)
+*This was tested on clean Ubuntu install (Ubuntu 22.04.1 LTS)*
