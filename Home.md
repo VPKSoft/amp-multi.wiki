@@ -6,4 +6,4 @@ Welcome to the amp-multi wiki!
 
 [External web sites for help](external_sites)
 
-[Linux Install]()
+[Linux Install](Linux-install)
