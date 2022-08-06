@@ -6,6 +6,8 @@ Welcome to the amp-multi wiki!
 
 [External web sites for help](external_sites)
 
+[Windows Install(Windows-Install)
+
 [Linux Install](Linux-install)
 
 [MacOS Install](MacOS-Install)
