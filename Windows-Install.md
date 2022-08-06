@@ -23,4 +23,7 @@
 ### Dependencies
 [.NET 6](https://dotnet.microsoft.com/en-us/download) is required.
 
+### Notes
+No elevated privileges are required for the installation as the installer installs the software only for current user.
+
 *Tested with Windows 11 Pro, OS build 21996.1, Windows Feature Experience Pack 321.14700.0.3*
