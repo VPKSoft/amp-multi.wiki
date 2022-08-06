@@ -8,4 +8,4 @@ Welcome to the amp-multi wiki!
 
 [Linux Install](Linux-install)
 
-[MacOS Install](MacOS Install)
+[MacOS Install](MacOS-Install)
