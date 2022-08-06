@@ -17,6 +17,6 @@
 ### Dependencies
 [.NET 6](https://dotnet.microsoft.com/en-us/download) is required.
 
-
+*This was tested on macOS Catalina Version 10.15.7 (19H15)*
 
 
