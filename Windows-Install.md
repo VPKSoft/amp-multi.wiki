@@ -26,4 +26,8 @@
 ### Notes
 No elevated privileges are required for the installation as the installer installs the software only for current user.
 
+Additionally Windows Security needs to be allowed to run the file:
+
+![image](https://user-images.githubusercontent.com/40712699/183251646-82534617-fa14-4ecf-acb1-fa5ff50a94b2.png)
+
 *Tested with Windows 11 Pro, OS build 21996.1, Windows Feature Experience Pack 321.14700.0.3*
