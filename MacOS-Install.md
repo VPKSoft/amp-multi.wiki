@@ -1,14 +1,14 @@
 # Install
-1. Download the `amp.EtoForms.zip` zip package from [Releases](https://github.com/VPKSoft/amp-multi/releases)
-2. Extract the zip package. You might get a notification suggesting moving the `amp.EtoForms.app` to Bin:
+1. Download the `amp.zip` zip package from [Releases](https://github.com/VPKSoft/amp-multi/releases)
+2. Extract the zip package. You might get a notification suggesting moving the `amp.app` to Bin:
 
-   ![image](https://user-images.githubusercontent.com/40712699/183250263-57a1bc93-f5f2-4edf-90e9-5a90b171e02d.png)
+   ![image](https://user-images.githubusercontent.com/40712699/183556443-aa7ca223-2f05-480c-890b-62722e8a2f63.png)
 
    *Select Cancel*
-3. Run: `xattr -c ./amp.EtoForms.app`
+3. Run: `xattr -c amp\#.app/`
 4. Now just start the application, this case it is extracted to desktop:
 
-   ![image](https://user-images.githubusercontent.com/40712699/183250386-97acd042-f54b-45d8-9612-fd477819255b.png)
+   ![image](https://user-images.githubusercontent.com/40712699/183556613-bed85aa0-f640-4c47-9db7-2e7f575049ed.png)
 
 
 
