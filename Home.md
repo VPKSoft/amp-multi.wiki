@@ -4,7 +4,7 @@ Welcome to the amp-multi wiki!
 
 [MacOS build on VS Code](MacOS-build-on-VS-Code)
 
-[External web sites for help](external_sites)
+[External web sites for help](External-web-sites-for-help)
 
 [Windows Install](Windows-Install)
 
