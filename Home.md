@@ -14,3 +14,4 @@ Welcome to the amp-multi wiki!
 
 # Software help (English)
 [About](index.md)
+[Install](install.md)
