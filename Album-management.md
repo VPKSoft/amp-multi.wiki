@@ -1,6 +1,6 @@
 # The album management dialog
 
-This dialog allows you to delete, rename and add albums into the [amp# database](amp%23-data-storing). The dialog can be accessed via the [main window file menu](main_window.html#album).
+This dialog allows you to delete, rename and add albums into the [amp# database](amp%23-data-storing). The dialog can be accessed via the [main window file menu](The-amp%23-main-window#album).
 
 ![image](https://user-images.githubusercontent.com/40712699/185760432-e086fee0-a213-4ba4-97bc-6f4c5a567f4e.png)
 
