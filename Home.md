@@ -18,3 +18,4 @@ Welcome to the amp-multi wiki!
 * [Main window](The-amp%23-main-window)
 * [Album management](Album-management)
 * [Track information](Track-information)
+* [Saved queues](Saved-queues)
