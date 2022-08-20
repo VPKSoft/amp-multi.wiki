@@ -20,3 +20,4 @@ Welcome to the amp-multi wiki!
 * [Track information](Track-information)
 * [Saved queues](Saved-queues)
 * [Settings](Settings)
+* [Color settings](Color-settings)
