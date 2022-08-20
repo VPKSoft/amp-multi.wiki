@@ -19,3 +19,4 @@ Welcome to the amp-multi wiki!
 * [Album management](Album-management)
 * [Track information](Track-information)
 * [Saved queues](Saved-queues)
+* [Settings](Settings)
