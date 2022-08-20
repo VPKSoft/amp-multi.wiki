@@ -8,13 +8,13 @@ The common settings contains common and miscellaneous settings.
 This setting allows the software to go on pause or quiet down the playback volume on a specific time span. E.g. you can set the evening to late morning to be quiet to keep the peace with the neighbors.
 
 **Language**
-The UI language, see [the currently supported languages](supported_languages.md) for a list. For this setting to take place the software must be manually restarted.
+The UI language, see [the currently supported languages](Supported-languages) for a list. For this setting to take place the software must be manually restarted.
 
 **Check for updates upon startup**
 Setting this to true the software checks for updates when it is run. By default the setting is disabled.
 
 **Stack queue**
-Tho software can be set to stack queue mode. In this mode the queue will not be consumed during playback. The played item is moved to the back of the queue and a specified percentage playback order in the queue is re-randomized.
+The software can be set to stack queue mode. In this mode the queue will not be consumed during playback. The played item is moved to the back of the queue and a specified percentage playback order in the queue is re-randomized.
 
 **Use track image window**
 This option displays a small frame window with the track image on the right side of the main window if the track has an image assigned to it.
