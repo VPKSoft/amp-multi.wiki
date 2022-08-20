@@ -13,7 +13,7 @@
 <kbd>Ctrl</kbd>+<kbd>S</kbd> or <kbd>⌘</kbd>+<kbd>S</kbd>.
 
 ## Saved queues
-<kbd>F3</kbd>, see, [Saved queue dialog](saved_queues_dialog.md)
+<kbd>F3</kbd>, see, [Saved queue dialog](Saved-queues)
 
 ## Clear the current queue
 <kbd>Ctrl</kbd>+<kbd>D</kbd> or <kbd>⌘</kbd>+<kbd>D</kbd>.
