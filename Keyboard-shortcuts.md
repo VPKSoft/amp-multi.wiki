@@ -4,7 +4,7 @@
 <kbd>F1</kbd>.
 
 ## Open the track information dialog
-<kbd>F4</kbd>, see, [Track information dialog](track_info.md)
+<kbd>F4</kbd>, see, [Track information dialog](Track-information)
 
 ## Quit the program
 <kbd>Ctrl</kbd>+<kbd>Q</kbd> or <kbd>⌘</kbd>+<kbd>Q</kbd>
