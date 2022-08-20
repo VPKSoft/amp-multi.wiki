@@ -1,0 +1,7 @@
+# The album management dialog
+
+This dialog allows you to delete, rename and add albums into the [amp# database](data_storing.md). The dialog can be accessed via the [main window file menu](main_window.html#album).
+
+![image](https://user-images.githubusercontent.com/40712699/185760432-e086fee0-a213-4ba4-97bc-6f4c5a567f4e.png)
+
+Albums can be renamed, added and deleted using this dialog. Deleting albums never deletes any tracks from the [amp# database](data_storing.md). The default album **can not** be deleted.
