@@ -21,3 +21,4 @@ Welcome to the amp-multi wiki!
 * [Saved queues](Saved-queues)
 * [Settings](Settings)
 * [Color settings](Color-settings)
+* [Keyboard shortcuts](Keyboard-shortcuts)
