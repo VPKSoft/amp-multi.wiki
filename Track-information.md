@@ -4,7 +4,7 @@ In the track information dialog the track file tag data can be viewed and change
 In the *File data (amp#)* tab the the track can also be assigned an alternative image by clicking the image box on the right. Changing the image will not affect the actual file.
 
 **The save button**
-The save button saves the **active** tab page changes. The *File data (tag)* affects directly to the audio file as the *File data (amp#)* affects only the [internal database](data_storing.md).
+The save button saves the **active** tab page changes. The *File data (tag)* affects directly to the audio file as the *File data (amp#)* affects only the [internal database](amp%23-data-storing).
 
 ![image](https://user-images.githubusercontent.com/40712699/185760550-8f68ef72-b8aa-410b-99ef-2010ed41816b.png)
 
