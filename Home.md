@@ -11,3 +11,6 @@ Welcome to the amp-multi wiki!
 [Linux Install](Linux-install)
 
 [MacOS Install](MacOS-Install)
+
+# Software help (English)
+[About](index.md)
