@@ -22,3 +22,4 @@ Welcome to the amp-multi wiki!
 * [Settings](Settings)
 * [Color settings](Color-settings)
 * [Keyboard shortcuts](Keyboard-shortcuts)
+* [amp# data storing](amp%23-data-storing)
