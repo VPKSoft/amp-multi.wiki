@@ -13,5 +13,5 @@ Welcome to the amp-multi wiki!
 [MacOS Install](MacOS-Install)
 
 # Software help (English)
-[About](index.md)
-[Install](install.md)
+* [About](index.md)
+* [Install](install.md)
