@@ -13,6 +13,6 @@ Welcome to the amp-multi wiki!
 [MacOS Install](MacOS-Install)
 
 # Software help (English)
-* [About](index.md)
-* [Install](install.md)
+* [About](About)
+* [Install](Install)
 * [Main window](The-amp%23-main-window)
