@@ -16,4 +16,5 @@ Welcome to the amp-multi wiki!
 * [About](About)
 * [Install](Install)
 * [Main window](The-amp%23-main-window)
+* [Track information](Track-information]
 - [Album management](Album-management)
