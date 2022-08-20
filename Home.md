@@ -15,4 +15,4 @@ Welcome to the amp-multi wiki!
 # Software help (English)
 * [About](index.md)
 * [Install](install.md)
-* [Main window](The-amp&#35;-main-window)
+* [Main window](The-amp%32-main-window)
