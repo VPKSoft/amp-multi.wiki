@@ -12,7 +12,7 @@ Welcome to the amp-multi wiki!
 
 [MacOS Install](MacOS-Install)
 
-[Nightly builds](Nightly builds)
+[Nightly builds](Nightly-builds)
 
 # Software help (English)
 * [About](About)
