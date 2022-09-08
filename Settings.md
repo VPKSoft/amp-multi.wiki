@@ -27,28 +27,19 @@ This option simply disables or enables the column headers of the main window tra
 **Retry count on playback failure**
 A value of how many times the software tries playback with a different track if the playback fails before stopping to retry.
 
-**Audio visualizer**
-*Display audio visualization* indicates whether to display audio visualization on bottom of the track list during playback.
-
-*Audio visualizer FFT Window function*
-With this option the FFT ([Fast Fourier Transform](https://en.wikipedia.org/wiki/Fast_Fourier_transform)) [windowing function](https://en.wikipedia.org/wiki/Window_function) can be changed. Just keep it to Hanning if you do not know what this means. It affects the form of the visualized audio signal bu assigning weight to the different frequency bands - thats how the author (with extremely limited knowledge) understands the thing.
-
-*Bar visualization mode*
-The audio visualization is rendered in bars if this is checked. Otherwise a line is rendered.
-
 **Help folder**
 As the help files are in a different package this is the location where the package was extracted. This should be set to the location of the extracted `help_pack` folder which contains many sub-folders.
 
 *The Common settings tab*
 
-![image](https://user-images.githubusercontent.com/40712699/185760835-3db1e08a-acd4-4ccf-b03e-de0534f33d6e.png)
+![image](https://user-images.githubusercontent.com/40712699/189184343-7df46ee3-396c-4c07-a791-3514f371abf0.png)
 
 ## Modified random
 The modified or biased or weighted random is a randomization so that the software randomizes tracks with better rating more often than those with less rating. You can also take into account the amount of playbacks, amount of early skips, amounts of randomized non-skipped playbacks.
 
 *The modified random tab*
 
-![image](https://user-images.githubusercontent.com/40712699/185760846-63c8a07c-9e3b-4f07-842f-86144bd551eb.png)
+![image](https://user-images.githubusercontent.com/40712699/189184392-7c0aab9d-8a37-4817-87eb-26912361ebb3.png)
 
 ## Track naming
 The track naming settings affect of how the tracks are displayed in the track list. The *Track naming formula* is for tracks which have not been renamed by the user. The *Renamed track naming formula* is for user named tracks.
@@ -59,6 +50,34 @@ The allowed formula sections are explained in the track naming tab and they can 
 
 *The track naming tab*
 
-![image](https://user-images.githubusercontent.com/40712699/185760856-60d9ab54-bfcf-4766-b723-acf491e4c247.png)
+![image](https://user-images.githubusercontent.com/40712699/189184418-a2827f1e-91c6-4a77-a2a2-071465a72066.png)
+
+## Audio visualization
+
+**Display Audio visualization**
+*Display audio visualization* indicates whether to display audio visualization on bottom of the track list during playback.
+
+*Audio visualizer FFT Window function*
+With this option the FFT ([Fast Fourier Transform](https://en.wikipedia.org/wiki/Fast_Fourier_transform)) [windowing function](https://en.wikipedia.org/wiki/Window_function) can be changed. Just keep it to Hanning if you do not know what this means. It affects the form of the visualized audio signal bu assigning weight to the different frequency bands - thats how the author (with extremely limited knowledge) understands the thing.
+
+**Bar visualization mode**
+The audio visualization is rendered in bars if this is checked. Otherwise a line is rendered.
+
+**Visualize audio levels**
+A value indicating whether to visualize the audio levels with the audio visualization area.
+
+**Horizontal level visualization**
+A value indicating whether to visualize the audio levels vertical or horizontal.
+
+*The audio levels in vertical*
+
+![image](https://user-images.githubusercontent.com/40712699/189184512-e8e92ac2-99ce-4286-b5d1-6b774d95da6a.png)
+
+*The audio levels in horizontal*
+
+![image](https://user-images.githubusercontent.com/40712699/189184490-cdb99334-b271-4945-9e1c-1b36841f224c.png)
 
 
+*The audio visualization tab*
+
+![image](https://user-images.githubusercontent.com/40712699/189184469-d9fa507b-92dc-43d2-8e10-694bd92f677a.png)
