@@ -23,6 +23,7 @@ Welcome to the amp-multi wiki!
 * [Saved queues](Saved-queues)
 * [Settings](Settings)
 * [Color settings](Color-settings)
+* [Icon settings](Icon-settings)
 * [Keyboard shortcuts](Keyboard-shortcuts)
 * [amp# data storing](amp%23-data-storing)
 * [License](License)
