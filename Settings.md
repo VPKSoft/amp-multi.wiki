@@ -32,14 +32,14 @@ As the help files are in a different package this is the location where the pack
 
 *The Common settings tab*
 
-![image](https://user-images.githubusercontent.com/40712699/189184343-7df46ee3-396c-4c07-a791-3514f371abf0.png)
+![image](https://user-images.githubusercontent.com/40712699/193072273-a7570e11-3b99-42fb-bde4-280350de7bea.png)
 
 ## Modified random
 The modified or biased or weighted random is a randomization so that the software randomizes tracks with better rating more often than those with less rating. You can also take into account the amount of playbacks, amount of early skips, amounts of randomized non-skipped playbacks.
 
 *The modified random tab*
 
-![image](https://user-images.githubusercontent.com/40712699/189184392-7c0aab9d-8a37-4817-87eb-26912361ebb3.png)
+![image](https://user-images.githubusercontent.com/40712699/193072379-bf54ad34-7533-448e-9b61-7e56a9a56069.png)
 
 ## Track naming
 The track naming settings affect of how the tracks are displayed in the track list. The *Track naming formula* is for tracks which have not been renamed by the user. The *Renamed track naming formula* is for user named tracks.
@@ -50,7 +50,7 @@ The allowed formula sections are explained in the track naming tab and they can 
 
 *The track naming tab*
 
-![image](https://user-images.githubusercontent.com/40712699/189184418-a2827f1e-91c6-4a77-a2a2-071465a72066.png)
+![image](https://user-images.githubusercontent.com/40712699/193072404-905befea-7bd2-4f67-b3d4-9f7aaebbf353.png)
 
 ## Audio visualization
 
@@ -80,4 +80,23 @@ A value indicating whether to visualize the audio levels vertical or horizontal.
 
 *The audio visualization tab*
 
-![image](https://user-images.githubusercontent.com/40712699/189184469-d9fa507b-92dc-43d2-8e10-694bd92f677a.png)
+![image](https://user-images.githubusercontent.com/40712699/193072494-c1aaa33c-103a-4368-8886-9a3be02b66ac.png)
+
+## Miscellaneous
+On this tab there are the miscellaneous settings which do not belong to any specific category directly.
+
+**Actions after the queue has finished**
+Tow actions can be defined to in the programs which are run when the queue has finished playing.
+
+The actions are: 
+
+* None
+* Stop playback
+* Pop stashed queue
+* Quit the application
+
+If the first action can not be run, the second action is run. Otherwise the first action is run and the situation is re-evaluated after the queue has finished playing again.
+
+*The Miscellaneous tab*
+
+![image](https://user-images.githubusercontent.com/40712699/193071984-ee0fa9fc-04c5-43b1-93b9-f4320732fd59.png)
