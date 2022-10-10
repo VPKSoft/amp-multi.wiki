@@ -86,7 +86,8 @@ A value indicating whether to visualize the audio levels vertical or horizontal.
 On this tab there are the miscellaneous settings which do not belong to any specific category directly.
 
 **Actions after the queue has finished**
-Tow actions can be defined to in the programs which are run when the queue has finished playing.
+
+Two actions can be defined to in the programs which are run when the queue has finished playing.
 
 The actions are: 
 
