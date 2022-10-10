@@ -26,4 +26,5 @@ Welcome to the amp-multi wiki!
 * [Icon settings](Icon-settings)
 * [Keyboard shortcuts](Keyboard-shortcuts)
 * [amp# data storing](amp%23-data-storing)
+* [Command line arguments](Command-line-arguments)
 * [License](License)
