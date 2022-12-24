@@ -110,7 +110,16 @@ Allows user to restore backed up application data from a zip file. The zip file 
 
 Before the backup is restored a following information is displayed: *"The application will shut down after the backup has been restored. Start the software again manually."*. After the backup has been restored a following message is displayed: *"Backup restore completed."*.
 
+**Error-tolerant search**
+
+Allows to use error-tolerant search for audio track filtering using *FuzzyWuzzy* algorithm.
+
+The *Minimum tolerance* defines the filtering tolerance between 0 to 100. The *Maximum results* defines the amount of filtered results the filtering should return.
+
+The *Always use error-tolerant search* defines if the *FuzzyWuzzy* algorithm should always be used for filtering, otherwise the algorithm is only used if the normal filtering yields no results.
+
 *The Miscellaneous tab*
 
-![image](https://user-images.githubusercontent.com/40712699/194886387-d62578cf-a61b-495a-b3d9-a55d7cdb8ba2.png)
+![image](https://user-images.githubusercontent.com/40712699/209436019-8feffdda-45cc-4387-a332-046d7c77060d.png)
+
 
