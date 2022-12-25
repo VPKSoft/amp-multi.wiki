@@ -2,7 +2,7 @@
 
 The main window consists of the menu, playback controls, album selector, volume, rating, position, search, track list, audio visualization and status bar.
 
-![image](https://user-images.githubusercontent.com/40712699/185759620-c0c273a0-d11e-4745-9748-f96af89902df.png)
+![image](https://user-images.githubusercontent.com/40712699/209474466-d5b4cef7-f50d-41fb-9f95-919341284e1f.png)
 
 ## The menu
 
