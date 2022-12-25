@@ -118,8 +118,13 @@ The *Minimum tolerance* defines the filtering tolerance between 0 to 100. The *M
 
 The *Always use error-tolerant search* defines if the *FuzzyWuzzy* algorithm should always be used for filtering, otherwise the algorithm is only used if the normal filtering yields no results.
 
+**Display track rating column**
+
+Indicates if the track rating column should be displayed in the playlist.
+
 *The Miscellaneous tab*
 
-![image](https://user-images.githubusercontent.com/40712699/209436019-8feffdda-45cc-4387-a332-046d7c77060d.png)
+![image](https://user-images.githubusercontent.com/40712699/209474394-3e2268ac-043a-4b62-8210-1b34b2c95953.png)
+
 
 
